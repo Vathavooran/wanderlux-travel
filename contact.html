@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with WanderLux Travel Agency. Call us, visit our office, or send an email. Submit our form for quick replies.">
+  <title>Contact Us | WanderLux Travel Agency</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">W</div>
+        <h1>Wander<span>Lux</span></h1>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" id="link-home">Home</a></li>
+          <li><a href="destinations.html" id="link-destinations">Destinations</a></li>
+          <li><a href="calculator.html" id="link-calculator">Cost Calculator</a></li>
+          <li><a href="about.html" id="link-about">About Us</a></li>
+          <li><a href="contact.html" class="active" id="link-contact">Contact</a></li>
+          <li><a href="appointment.html" class="mobile-cta-link" id="link-appt-mobile">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <a href="appointment.html" class="nav-cta" id="nav-btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Contact Us Main Section -->
+  <section class="contact-section" id="contact-section-sec">
+    <div class="container">
+      <div class="contact-layout">
+        
+        <!-- Left Column: Contact info details & Map placeholder -->
+        <div class="reveal slide-left">
+          <h2>Get in Touch</h2>
+          <p style="color: var(--text-muted); margin-bottom: 40px;">Have questions about pricing, destinations, or customization options? Reach out to our customer service desk directly or send us a message through the form.</p>
+
+          <div class="contact-info-block">
+            <!-- Office Address -->
+            <div class="info-item">
+              <div class="info-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-item-details">
+                <h4>Office Location</h4>
+                <p>123 Luxury Promenade, Level 4, Melbourne VIC 3000, Australia</p>
+              </div>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="info-item">
+              <div class="info-item-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-item-details">
+                <h4>Phone Hotline</h4>
+                <p>+61 (3) 9876 5432 (Mon - Fri, 9am - 6pm AEST)</p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="info-item">
+              <div class="info-item-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-item-details">
+                <h4>Direct Email</h4>
+                <p>bookings@wanderlux-travel.com</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stylised Map Container -->
+          <div class="map-container">
+            <div class="map-placeholder-overlay">
+              <span><i class="fa-solid fa-earth-oceania"></i></span>
+              <h4>Melbourne CBD HQ Map</h4>
+              <p>Level 4, 123 Luxury Promenade, Melbourne VIC 3000</p>
+              <a href="https://maps.google.com" target="_blank" class="btn btn-secondary" style="font-size: 0.8rem; padding: 6px 16px; margin-top: 10px; border-width: 1px;">Open Google Maps <i class="fa-solid fa-up-right-from-square" style="font-size: 0.7rem; margin-left: 4px;"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive General Contact Form -->
+        <div class="reveal slide-right">
+          <div style="background-color: var(--bg-white); padding: 40px; border-radius: var(--radius-md); box-shadow: var(--shadow-md); border: 1px solid rgba(10,37,64,0.05);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 24px;">Send Us a Message</h3>
+            
+            <form id="contact-form" novalidate>
+              <!-- Name -->
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. Jane Doe" required>
+                <div class="error-msg" id="err-contact-name"><i class="fa-solid fa-circle-exclamation"></i> Please enter your name.</div>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. jane.doe@example.com" required>
+                <div class="error-msg" id="err-contact-email"><i class="fa-solid fa-circle-exclamation"></i> Please enter a valid email address.</div>
+              </div>
+
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Enquiry about Bali Tour" required>
+                <div class="error-msg" id="err-contact-subject"><i class="fa-solid fa-circle-exclamation"></i> Subject must be at least 3 characters.</div>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-input" rows="5" placeholder="Enter your detailed query here..." required></textarea>
+                <div class="error-msg" id="err-contact-message"><i class="fa-solid fa-circle-exclamation"></i> Please enter your message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="btn-submit-contact" style="width: 100%; border: none;">
+                Send Message <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+              </button>
+            </form>
+
+            <!-- Visual SMTP Email Simulator Console -->
+            <div class="email-simulator" id="email-simulator">
+              <div class="terminal-header">
+                <div class="terminal-title">
+                  <span class="terminal-dot"></span>
+                  <span>SMTP Direct Transmission Console</span>
+                </div>
+                <div class="terminal-buttons">
+                  <span class="terminal-btn-circle terminal-close"></span>
+                  <span class="terminal-btn-circle terminal-min"></span>
+                  <span class="terminal-btn-circle terminal-max"></span>
+                </div>
+              </div>
+              <div class="terminal-body" id="terminal-body">
+                <!-- Log statements printed here dynamically via forms.js -->
+                <div class="terminal-line info">Awaiting form submission...</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <div class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">W</div>
+            <h1 style="color: var(--bg-white);">Wander<span>Lux</span></h1>
+          </div>
+          <p>Crafting bespoke luxury travel itineraries and guided vacations. Discover custom experiences around the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Cost Calculator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html?filter=packages">Holiday Packages</a></li>
+            <li><a href="destinations.html?filter=tours">Guided Tours</a></li>
+            <li><a href="destinations.html?filter=flights">Flights & Hotels</a></li>
+            <li><a href="destinations.html?filter=honeymoon">Honeymoon Specials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <span>123 Luxury Promenade, Level 4,<br>Melbourne VIC 3000, Australia</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <span>+61 (3) 9876 5432</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <span>bookings@wanderlux-travel.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WanderLux Travel Agency. All rights reserved. ICT502 Assessment 2.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

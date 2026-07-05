@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Schedule a consultation with a WanderLux travel specialist. Plan your customized holiday package, guided tour, or cruise.">
+  <title>Book an Appointment | WanderLux Travel Agency</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">W</div>
+        <h1>Wander<span>Lux</span></h1>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" id="link-home">Home</a></li>
+          <li><a href="destinations.html" id="link-destinations">Destinations</a></li>
+          <li><a href="calculator.html" id="link-calculator">Cost Calculator</a></li>
+          <li><a href="about.html" id="link-about">About Us</a></li>
+          <li><a href="contact.html" id="link-contact">Contact</a></li>
+          <li><a href="appointment.html" class="active mobile-cta-link" id="link-appt-mobile">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <a href="appointment.html" class="nav-cta" id="nav-btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Appointment Section -->
+  <section class="appointment-section" id="appointment-section-sec">
+    <div class="container">
+      <div class="appointment-container reveal scale-in">
+        <h2>Request an Appointment</h2>
+        <p class="subtitle">Book a one-on-one virtual or in-office consultation with our destination experts to design your dream getaway.</p>
+
+        <form id="appointment-form" novalidate>
+          <div class="form-grid">
+            
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="appt-name">Full Name</label>
+              <input type="text" id="appt-name" class="form-input" placeholder="e.g. John Doe" required>
+              <div class="error-msg" id="err-appt-name"><i class="fa-solid fa-circle-exclamation"></i> Please enter a valid name (at least 2 characters).</div>
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+              <label for="appt-email">Email Address</label>
+              <input type="email" id="appt-email" class="form-input" placeholder="e.g. john.doe@example.com" required>
+              <div class="error-msg" id="err-appt-email"><i class="fa-solid fa-circle-exclamation"></i> Please enter a valid email address.</div>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+              <label for="appt-phone">Phone Number</label>
+              <input type="tel" id="appt-phone" class="form-input" placeholder="e.g. +61 412 345 678" required>
+              <div class="error-msg" id="err-appt-phone"><i class="fa-solid fa-circle-exclamation"></i> Please enter a valid phone number (8-15 digits).</div>
+            </div>
+
+            <!-- Preferred Date -->
+            <div class="form-group">
+              <label for="appt-date">Preferred Consultation Date</label>
+              <!-- datepicker is restricted to future dates dynamically in forms.js -->
+              <input type="date" id="appt-date" class="form-input" required>
+              <div class="error-msg" id="err-appt-date"><i class="fa-solid fa-circle-exclamation"></i> Please choose a future consultation date.</div>
+            </div>
+
+            <!-- Message details / itinerary query -->
+            <div class="form-group full-width">
+              <label for="appt-message">Tell Us About Your Travel Plans</label>
+              <textarea id="appt-message" class="form-input" rows="6" placeholder="Mention your preferred cities, style preference, budget limits, or any custom requests..." required></textarea>
+              <div class="error-msg" id="err-appt-message"><i class="fa-solid fa-circle-exclamation"></i> Please write a short message regarding your vacation plans.</div>
+            </div>
+
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary" id="btn-submit-appt" style="border: none; padding: 14px 45px;">
+              Submit Request <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal overlay: Success notification popup -->
+  <div class="modal-overlay" id="appointment-success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <div class="modal-icon"><i class="fa-solid fa-calendar-check"></i></div>
+      <h3 id="modal-title">Request Submitted!</h3>
+      <p>Thank you for choosing WanderLux. Our professional travel consultant will review your specifications and contact you within 24 hours to confirm your consultation schedule.</p>
+      <button class="btn btn-primary" id="modal-close-btn" style="border: none; padding: 10px 30px;">Close Window</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <div class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">W</div>
+            <h1 style="color: var(--bg-white);">Wander<span>Lux</span></h1>
+          </div>
+          <p>Crafting bespoke luxury travel itineraries and guided vacations. Discover custom experiences around the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Cost Calculator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html?filter=packages">Holiday Packages</a></li>
+            <li><a href="destinations.html?filter=tours">Guided Tours</a></li>
+            <li><a href="destinations.html?filter=flights">Flights & Hotels</a></li>
+            <li><a href="destinations.html?filter=honeymoon">Honeymoon Specials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <span>123 Luxury Promenade, Level 4,<br>Melbourne VIC 3000, Australia</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <span>+61 (3) 9876 5432</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <span>bookings@wanderlux-travel.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WanderLux Travel Agency. All rights reserved. ICT502 Assessment 2.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

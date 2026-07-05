@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate your travel package cost dynamically with WanderLux Travel Agency's Trip Cost Calculator. Set your destination, style, and duration.">
+  <title>Trip Cost Calculator | WanderLux Travel Agency</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">W</div>
+        <h1>Wander<span>Lux</span></h1>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" id="link-home">Home</a></li>
+          <li><a href="destinations.html" id="link-destinations">Destinations</a></li>
+          <li><a href="calculator.html" class="active" id="link-calculator">Cost Calculator</a></li>
+          <li><a href="about.html" id="link-about">About Us</a></li>
+          <li><a href="contact.html" id="link-contact">Contact</a></li>
+          <li><a href="appointment.html" class="mobile-cta-link" id="link-appt-mobile">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <a href="appointment.html" class="nav-cta" id="nav-btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Calculator Main Section -->
+  <section class="calculator-section" id="calculator-section-sec">
+    <div class="container">
+      <div class="calculator-wrapper reveal scale-in">
+        
+        <!-- Left Panel: Calculator Form Inputs -->
+        <div class="calculator-form-container">
+          <h2>Trip Cost Calculator</h2>
+          <p>Estimate the baseline costs of your customized luxury itinerary. Adjust options to update your calculation in real-time.</p>
+          
+          <form id="trip-calculator-form">
+            <div class="form-grid">
+              
+              <!-- Destination Selection -->
+              <div class="form-group full-width">
+                <label for="calc-destination">Where would you like to go?</label>
+                <select id="calc-destination" class="form-select" required>
+                  <option value="" disabled selected>-- Select Destination --</option>
+                  <option value="bali">Bali, Indonesia ($90/day per person + $110/day lodging)</option>
+                  <option value="paris">Paris, France ($160/day per person + $240/day lodging)</option>
+                  <option value="tokyo">Tokyo, Japan ($140/day per person + $190/day lodging)</option>
+                  <option value="maldives">Maldives ($220/day per person + $350/day lodging)</option>
+                  <option value="rome">Rome, Italy ($130/day per person + $180/day lodging)</option>
+                  <option value="sydney">Sydney, Australia ($120/day per person + $170/day lodging)</option>
+                </select>
+              </div>
+
+              <!-- Number of Travellers -->
+              <div class="form-group">
+                <label for="calc-travelers">Number of Travellers</label>
+                <input type="number" id="calc-travelers" class="form-input" min="1" max="50" value="2" required>
+              </div>
+
+              <!-- Duration (Days) -->
+              <div class="form-group">
+                <label for="calc-days">Number of Days</label>
+                <input type="number" id="calc-days" class="form-input" min="1" max="90" value="5" required>
+              </div>
+
+              <!-- Travel Style Radio Selections -->
+              <div class="form-group full-width">
+                <label>Preferred Travel Style</label>
+                <div class="radio-group">
+                  <!-- Budget Style -->
+                  <label class="radio-card">
+                    <input type="radio" name="travel-style" value="budget" id="style-budget">
+                    <div class="radio-content">
+                      <span class="style-title">Budget</span>
+                      <span class="style-desc">Base cost (1.0x multiplier)</span>
+                    </div>
+                  </label>
+
+                  <!-- Standard Style -->
+                  <label class="radio-card selected">
+                    <input type="radio" name="travel-style" value="standard" id="style-standard" checked>
+                    <div class="radio-content">
+                      <span class="style-title">Standard</span>
+                      <span class="style-desc">Comfort stays (1.5x multiplier)</span>
+                    </div>
+                  </label>
+
+                  <!-- Luxury Style -->
+                  <label class="radio-card">
+                    <input type="radio" name="travel-style" value="luxury" id="style-luxury">
+                    <div class="radio-content">
+                      <span class="style-title">Luxury</span>
+                      <span class="style-desc">5-Star premium (2.5x multiplier)</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Panel: Calculation Results -->
+        <div class="calculator-result-container">
+          
+          <!-- Results Placeholder -->
+          <div class="result-placeholder">
+            <div class="result-placeholder-icon"><i class="fa-solid fa-calculator"></i></div>
+            <h3>Awaiting Selection</h3>
+            <p>Please enter your destination, travellers count, and trip duration to display your estimated package cost.</p>
+          </div>
+
+          <!-- Active Calculation Display -->
+          <div class="result-active">
+            <div class="result-heading">Cost Summary</div>
+            <div class="result-destination" id="res-destination">Bali, Indonesia</div>
+            
+            <div class="result-cost-box">
+              <div class="result-cost-label">Estimated Package Cost</div>
+              <div class="result-cost-val" id="res-total-cost">$0</div>
+            </div>
+
+            <!-- Summary Text required by Rubric -->
+            <div class="result-note-box" id="res-note">
+              <span id="res-note-text">Estimated cost for 2 travellers to Bali for 5 days: $2,450 – Standard Travel Package.</span>
+            </div>
+
+            <!-- Breakdown Rows -->
+            <div class="result-breakdown">
+              <div class="breakdown-row">
+                <span>Base Tourist Daily Expense</span>
+                <span id="res-base-cost">$0</span>
+              </div>
+              <div class="breakdown-row">
+                <span>Base Accommodation Expense</span>
+                <span id="res-hotel-cost">$0</span>
+              </div>
+              <div class="breakdown-row">
+                <span>Travel Style Multiplier</span>
+                <span id="res-style-multiplier">x1.5 (STANDARD)</span>
+              </div>
+              <div class="breakdown-row total-row">
+                <span>Grand Estimate Total</span>
+                <span>Includes local fees</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="btn-book-calculated" style="width: 100%; border: none;">
+              Book This Package <i class="fa-solid fa-calendar-check" style="margin-left: 8px;"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <div class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">W</div>
+            <h1 style="color: var(--bg-white);">Wander<span>Lux</span></h1>
+          </div>
+          <p>Crafting bespoke luxury travel itineraries and guided vacations. Discover custom experiences around the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Cost Calculator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html?filter=packages">Holiday Packages</a></li>
+            <li><a href="destinations.html?filter=tours">Guided Tours</a></li>
+            <li><a href="destinations.html?filter=flights">Flights & Hotels</a></li>
+            <li><a href="destinations.html?filter=honeymoon">Honeymoon Specials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <span>123 Luxury Promenade, Level 4,<br>Melbourne VIC 3000, Australia</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <span>+61 (3) 9876 5432</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <span>bookings@wanderlux-travel.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WanderLux Travel Agency. All rights reserved. ICT502 Assessment 2.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/calculator.js"></script>
+  <script>
+    // Handle checking URL parameters to set initial form fields (e.g. ?dest=bali&style=standard)
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlDest = urlParams.get('dest');
+      const urlStyle = urlParams.get('style');
+
+      if (urlDest) {
+        const destSelect = document.getElementById('calc-destination');
+        if (destSelect) {
+          destSelect.value = urlDest.toLowerCase();
+          // Dispatch change event to trigger calculation
+          destSelect.dispatchEvent(new Event('change'));
+        }
+      }
+
+      if (urlStyle) {
+        const radioToSelect = document.getElementById(`style-${urlStyle.toLowerCase()}`);
+        if (radioToSelect) {
+          radioToSelect.checked = true;
+          // Trigger click event on parent card to update CSS selections
+          radioToSelect.closest('.radio-card').click();
+        }
+      }
+    });
+  </script>
+</body>
+</html>

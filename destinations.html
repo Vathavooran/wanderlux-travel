@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore WanderLux Travel Agency's premium services: Holiday Packages, Guided Tours, Flights & Hotels, and Honeymoon Specials. Customize your ideal escape.">
+  <title>Destinations & Services | WanderLux Travel Agency</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* Custom styling for destinations filter section */
+    .packages-grid {
+      transition: all 0.4s ease;
+    }
+    
+    .package-card {
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    
+    .package-card.hidden {
+      display: none;
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    
+    .inclusions-list {
+      margin: 14px 0;
+      padding-left: 0;
+    }
+    
+    .inclusions-list li {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .inclusions-list i {
+      color: var(--primary-teal);
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">W</div>
+        <h1>Wander<span>Lux</span></h1>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" id="link-home">Home</a></li>
+          <li><a href="destinations.html" class="active" id="link-destinations">Destinations</a></li>
+          <li><a href="calculator.html" id="link-calculator">Cost Calculator</a></li>
+          <li><a href="about.html" id="link-about">About Us</a></li>
+          <li><a href="contact.html" id="link-contact">Contact</a></li>
+          <li><a href="appointment.html" class="mobile-cta-link" id="link-appt-mobile">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <a href="appointment.html" class="nav-cta" id="nav-btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Destinations Header Section -->
+  <section class="destinations-header" style="background-color: var(--primary-deep); color: var(--bg-white); padding: 140px 0 65px 0; text-align: center; position: relative;">
+    <div class="container reveal fade-up">
+      <h2 style="color: var(--bg-white); font-size: 2.5rem; margin-bottom: 12px;">Destinations & Services</h2>
+      <p style="color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto;">Select from our premium catalog of holiday packages, tailored guided group tours, flight and accommodation combinations, or romantic honey moon settings.</p>
+    </div>
+  </section>
+
+  <!-- Filter & Catalog Section -->
+  <section class="catalog-section" id="catalog-section-sec">
+    <div class="container">
+      <!-- Filtering Tabs -->
+      <div class="filter-tabs reveal fade-up">
+        <button class="filter-btn active" data-filter="all">All Services</button>
+        <button class="filter-btn" data-filter="packages">Holiday Packages</button>
+        <button class="filter-btn" data-filter="tours">Guided Tours</button>
+        <button class="filter-btn" data-filter="flights">Flights & Hotels</button>
+        <button class="filter-btn" data-filter="honeymoon">Honeymoon Specials</button>
+      </div>
+
+      <!-- Catalog Grid -->
+      <div class="packages-grid" id="destinations-grid">
+        <!-- 1. Bali (Holiday Package) -->
+        <div class="package-card reveal fade-up" data-category="packages">
+          <div class="package-img-container">
+            <span class="package-badge">Holiday Package</span>
+            <img class="package-img" src="images/bali.png" alt="Relaxing beach sunset in Bali, Indonesia">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.9 (120 reviews)</span>
+            </div>
+            <h3>Bali Leisure Haven</h3>
+            <p class="package-desc">Indulge in a tranquil island escape featuring beachfront luxury villas, local culture, and private guide services.</p>
+            <ul class="inclusions-list">
+              <li><i class="fa-solid fa-circle-check"></i> 5-Star Beach Villa Lodging</li>
+              <li><i class="fa-solid fa-circle-check"></i> Private Tour Guide & Car</li>
+              <li><i class="fa-solid fa-circle-check"></i> Daily Gourmet Breakfast & Spa</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price">$1,850 <span>/ person</span></div>
+              <a href="calculator.html?dest=bali&style=standard" class="package-link" id="dest-calc-bali">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Paris (Honeymoon Special) -->
+        <div class="package-card reveal fade-up" data-category="honeymoon" style="transition-delay: 0.1s;">
+          <div class="package-img-container">
+            <span class="package-badge">Honeymoon Special</span>
+            <img class="package-img" src="images/paris.png" alt="Cozy cafe and flowers in Paris near Eiffel Tower">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.8 (85 reviews)</span>
+            </div>
+            <h3>Romantic Paris Getaway</h3>
+            <p class="package-desc">Explore the City of Lights with sunset dinner cruises, private museum passes, and luxury Parisian accommodation.</p>
+            <ul class="inclusions-list">
+              <li><i class="fa-solid fa-circle-check"></i> Boutique Historic Hotel</li>
+              <li><i class="fa-solid fa-circle-check"></i> Private Seine Dinner Cruise</li>
+              <li><i class="fa-solid fa-circle-check"></i> VIP Louvre Museum Tickets</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price">$2,900 <span>/ person</span></div>
+              <a href="calculator.html?dest=paris&style=luxury" class="package-link" id="dest-calc-paris">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Tokyo (Guided Tour) -->
+        <div class="package-card reveal fade-up" data-category="tours" style="transition-delay: 0.2s;">
+          <div class="package-img-container">
+            <span class="package-badge">Guided Tour</span>
+            <img class="package-img" src="images/tokyo.png" alt="Shinto gate and sunset view of Mt Fuji in Tokyo">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.9 (98 reviews)</span>
+            </div>
+            <h3>Tokyo Heritage & Neon</h3>
+            <p class="package-desc">Discover the synthesis of centuries-old Shinto shrines and futuristic modern streets with a tour group.</p>
+            <ul class="inclusions-list">
+              <li><i class="fa-solid fa-circle-check"></i> Luxury City Hotels</li>
+              <li><i class="fa-solid fa-circle-check"></i> Bullet Train Passes (Shinkansen)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Private Culinary Masterclasses</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price">$2,650 <span>/ person</span></div>
+              <a href="calculator.html?dest=tokyo&style=standard" class="package-link" id="dest-calc-tokyo">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Maldives (Honeymoon Special / Flights & Hotels) -->
+        <div class="package-card reveal fade-up" data-category="honeymoon" style="transition-delay: 0.1s;">
+          <div class="package-img-container">
+            <span class="package-badge">Honeymoon Special</span>
+            <img class="package-img" src="images/bali.png" alt="Maldives ocean resort sunset and sandy beach">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 5 Days / 4 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 5.0 (42 reviews)</span>
+            </div>
+            <h3>Maldives Sunset Bliss</h3>
+            <p class="package-desc">The ultimate romantic getaway. Dine underwater and stay in luxury overwater bungalows on a private coral island.</p>
+            <ul class="inclusions-list">
+              <li><i class="fa-solid fa-circle-check"></i> Premium Overwater Bungalow</li>
+              <li><i class="fa-solid fa-circle-check"></i> Undersea Restaurant Dinner</li>
+              <li><i class="fa-solid fa-circle-check"></i> Roundtrip Speedboat Transfers</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price">$3,800 <span>/ person</span></div>
+              <a href="calculator.html?dest=maldives&style=luxury" class="package-link" id="dest-calc-maldives">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Rome (Guided Tour) -->
+        <div class="package-card reveal fade-up" data-category="tours" style="transition-delay: 0.15s;">
+          <div class="package-img-container">
+            <span class="package-badge">Guided Tour</span>
+            <img class="package-img" src="images/paris.png" alt="Colosseum in Rome, Italy">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.7 (74 reviews)</span>
+            </div>
+            <h3>Grand Tour of Rome</h3>
+            <p class="package-desc">Unveil the historical treasures of Rome with skip-the-line Colosseum access, food tastings, and local guides.</p>
+            <ul class="inclusions-list">
+              <li><i class="fa-solid fa-circle-check"></i> Historic City Center Hotel</li>
+              <li><i class="fa-solid fa-circle-check"></i> Vatican & Colosseum VIP Passes</li>
+              <li><i class="fa-solid fa-circle-check"></i> Italian Gastronomy Wine Tours</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price">$2,100 <span>/ person</span></div>
+              <a href="calculator.html?dest=rome&style=standard" class="package-link" id="dest-calc-rome">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Sydney (Flights & Hotels) -->
+        <div class="package-card reveal fade-up" data-category="flights" style="transition-delay: 0.2s;">
+          <div class="package-img-container">
+            <span class="package-badge">Flights & Hotels</span>
+            <img class="package-img" src="images/tokyo.png" alt="Sydney Opera House view from harbour">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.8 (61 reviews)</span>
+            </div>
+            <h3>Sydney Harbour View</h3>
+            <p class="package-desc">Fly and stay in style. A premium accommodation bundle overlooking the iconic Sydney Opera House and Harbour Bridge.</p>
+            <ul class="inclusions-list">
+              <li><i class="fa-solid fa-circle-check"></i> Return Business Class Flights</li>
+              <li><i class="fa-solid fa-circle-check"></i> Luxury Sydney Harbour Stay</li>
+              <li><i class="fa-solid fa-circle-check"></i> BridgeClimb & Cruise Tour Tickets</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price">$1,950 <span>/ person</span></div>
+              <a href="calculator.html?dest=sydney&style=standard" class="package-link" id="dest-calc-sydney">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <div class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">W</div>
+            <h1 style="color: var(--bg-white);">Wander<span>Lux</span></h1>
+          </div>
+          <p>Crafting bespoke luxury travel itineraries and guided vacations. Discover custom experiences around the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Cost Calculator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="f-filter" data-filter="packages">Holiday Packages</a></li>
+            <li><a href="#" class="f-filter" data-filter="tours">Guided Tours</a></li>
+            <li><a href="#" class="f-filter" data-filter="flights">Flights & Hotels</a></li>
+            <li><a href="#" class="f-filter" data-filter="honeymoon">Honeymoon Specials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <span>123 Luxury Promenade, Level 4,<br>Melbourne VIC 3000, Australia</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <span>+61 (3) 9876 5432</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <span>bookings@wanderlux-travel.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WanderLux Travel Agency. All rights reserved. ICT502 Assessment 2.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script>
+    // Destinations Page Category Filtering Logic
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('#destinations-grid .package-card');
+      const footerFilters = document.querySelectorAll('.f-filter');
+
+      const applyCategoryFilter = (category) => {
+        // Update active tab styling
+        filterBtns.forEach(btn => {
+          if (btn.getAttribute('data-filter') === category) {
+            btn.classList.add('active');
+          } else {
+            btn.classList.remove('active');
+          }
+        });
+
+        // Filter cards
+        cards.forEach(card => {
+          const cardCat = card.getAttribute('data-category');
+          
+          if (category === 'all' || cardCat === category) {
+            card.classList.remove('hidden');
+            // Re-trigger scroll reveal observer if card was hidden and now shown
+            setTimeout(() => {
+              card.classList.add('reveal-visible');
+            }, 50);
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      };
+
+      // Tab Buttons Listener
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          applyCategoryFilter(filter);
+        });
+      });
+
+      // Footer Filter Links Listener
+      footerFilters.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const filter = link.getAttribute('data-filter');
+          applyCategoryFilter(filter);
+          document.getElementById('catalog-section-sec').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Check URL parameters for page initial filters (e.g. ?filter=tours)
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlFilter = urlParams.get('filter');
+      if (urlFilter) {
+        applyCategoryFilter(urlFilter);
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WanderLux Travel Agency offers luxury custom vacation planning, guided tours, and flights. Explore our premium destinations and calculate your trip cost today.">
+  <title>WanderLux Travel Agency | Luxury Holiday Planning & Tours</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">W</div>
+        <h1>Wander<span>Lux</span></h1>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" id="link-home">Home</a></li>
+          <li><a href="destinations.html" id="link-destinations">Destinations</a></li>
+          <li><a href="calculator.html" id="link-calculator">Cost Calculator</a></li>
+          <li><a href="about.html" id="link-about">About Us</a></li>
+          <li><a href="contact.html" id="link-contact">Contact</a></li>
+          <li><a href="appointment.html" class="mobile-cta-link" id="link-appt-mobile">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <a href="appointment.html" class="nav-cta" id="nav-btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Rotating Banner Section -->
+  <section class="hero" id="hero-section">
+    <div class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('images/bali.png');" aria-label="Tropical beach sunset in Bali, Indonesia"></div>
+      <div class="hero-slide" style="background-image: url('images/paris.png');" aria-label="Scenic view of the Eiffel Tower in Paris at twilight"></div>
+      <div class="hero-slide" style="background-image: url('images/tokyo.png');" aria-label="Modern Tokyo city skyline at twilight with Mount Fuji"></div>
+    </div>
+    
+    <div class="container">
+      <div class="hero-content reveal fade-up">
+        <span class="hero-tagline">Crafting Extraordinary Journeys</span>
+        <h2>Explore the World in Absolute Luxury</h2>
+        <p>WanderLux Travel Agency designs custom-tailored holiday packages, guided excursions, and high-end travel experiences for the discerning globetrotter.</p>
+        <div class="hero-buttons">
+          <a href="calculator.html" class="btn btn-primary" id="hero-btn-calc">Calculate Trip Cost</a>
+          <a href="destinations.html" class="btn btn-secondary" id="hero-btn-dest">View Packages</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Dots Indicators -->
+    <div class="slider-dots">
+      <button class="dot active" aria-label="Slide 1: Bali"></button>
+      <button class="dot" aria-label="Slide 2: Paris"></button>
+      <button class="dot" aria-label="Slide 3: Tokyo"></button>
+    </div>
+  </section>
+
+  <!-- Info Cards Section (Highlights of Values/Offerings) -->
+  <section class="info-section" id="intro-features">
+    <div class="container">
+      <div class="info-row">
+        <div class="info-card reveal fade-up">
+          <div class="info-icon"><i class="fa-solid fa-compass"></i></div>
+          <h3>Curated Destinations</h3>
+          <p>Hand-picked boutique hotels, private local guides, and unique experiences designed exclusively for you.</p>
+        </div>
+        <div class="info-card reveal fade-up" style="transition-delay: 0.15s;">
+          <div class="info-icon"><i class="fa-solid fa-hotel"></i></div>
+          <h3>Luxury Stays</h3>
+          <p>Direct partnerships with world-renowned resorts, luxury villas, and 5-star accommodations worldwide.</p>
+        </div>
+        <div class="info-card reveal fade-up" style="transition-delay: 0.3s;">
+          <div class="info-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>24/7 Concierge Support</h3>
+          <p>Your dedicated travel advisor is always on call, ensuring seamless travel and peace of mind during your stay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome Introduction Section -->
+  <section class="welcome-intro" id="welcome-intro-sec">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center;">
+        <div class="reveal slide-left">
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px; text-align: left;">Welcome to WanderLux Travel Agency</h2>
+          <p style="color: var(--text-muted); margin-bottom: 20px;">For over a decade, WanderLux has been transforming standard vacations into extraordinary lifework memories. We understand that travel is personal, which is why we do not believe in one-size-fits-all holiday plans.</p>
+          <p style="color: var(--text-muted); margin-bottom: 24px;">Whether you desire a romantic getaway to Paris, an exotic escape to Bali, or an energetic exploration of Tokyo, our veteran travel experts customize every detail to match your exact standard of comfort, adventure, and refinement.</p>
+          <a href="about.html" class="btn btn-primary" id="welcome-btn-about" style="padding: 12px 28px;">Discover Our Values</a>
+        </div>
+        <div class="reveal slide-right" style="position: relative;">
+          <div style="border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-lg); border: 8px solid var(--bg-white);">
+            <img src="images/bali.png" alt="Tropical resort swimming pool in Bali" style="width: 100%; height: 350px; object-fit: cover;">
+          </div>
+          <div style="position: absolute; bottom: -20px; left: -20px; background-color: var(--accent-gold); color: var(--primary-deep); padding: 16px 24px; border-radius: var(--radius-md); box-shadow: var(--shadow-md); font-weight: 700;">
+            <p style="font-size: 1.5rem; line-height: 1; margin: 0;">10k+</p>
+            <p style="font-size: 0.75rem; text-transform: uppercase; margin: 0; letter-spacing: 0.5px;">Happy Travelers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights of Popular Travel Packages -->
+  <section class="featured-packages" id="featured-packages-sec" style="background-color: var(--bg-light);">
+    <div class="container">
+      <h2 class="section-title reveal fade-up">Popular Packages</h2>
+      <p class="section-subtitle reveal fade-up">Explore our most requested travel itineraries and find your next dream destination.</p>
+
+      <div class="packages-grid">
+        <!-- Package 1: Bali -->
+        <div class="package-card reveal fade-up">
+          <div class="package-img-container">
+            <span class="package-badge">Tropical Escape</span>
+            <img class="package-img" src="images/bali.png" alt="Clear crystal sea of Bali beach">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.9 (120 reviews)</span>
+            </div>
+            <h3>Bali Leisure Haven</h3>
+            <p class="package-desc">Immerse yourself in serenity with private pool villa stays, guided temple tours, spa treatments, and stunning coastal sunsets.</p>
+            <div class="package-footer">
+              <div class="package-price">$1,850 <span>/ person</span></div>
+              <a href="calculator.html?dest=bali&style=standard" class="package-link" id="pkg-link-bali">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 2: Paris -->
+        <div class="package-card reveal fade-up" style="transition-delay: 0.15s;">
+          <div class="package-img-container">
+            <span class="package-badge">Cultural Luxe</span>
+            <img class="package-img" src="images/paris.png" alt="A romantic café front with the Eiffel Tower in Paris">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.8 (85 reviews)</span>
+            </div>
+            <h3>Romantic Paris Getaway</h3>
+            <p class="package-desc">Indulge in French haute cuisine, private Louvre Museum entry, Seine River dinner cruises, and boutique central hotel lodgings.</p>
+            <div class="package-footer">
+              <div class="package-price">$2,900 <span>/ person</span></div>
+              <a href="calculator.html?dest=paris&style=standard" class="package-link" id="pkg-link-paris">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 3: Tokyo -->
+        <div class="package-card reveal fade-up" style="transition-delay: 0.3s;">
+          <div class="package-img-container">
+            <span class="package-badge">Modern Exotica</span>
+            <img class="package-img" src="images/tokyo.png" alt="Traditional temple in Tokyo against futuristic skyscrapers">
+          </div>
+          <div class="package-content">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+              <span class="package-rating"><i class="fa-solid fa-star"></i> 4.9 (98 reviews)</span>
+            </div>
+            <h3>Tokyo Heritage & Neon</h3>
+            <p class="package-desc">Discover the contrast of ancient shrines and towering modern streets, with luxury bullet train travel and sushi culinary classes.</p>
+            <div class="package-footer">
+              <div class="package-price">$2,650 <span>/ person</span></div>
+              <a href="calculator.html?dest=tokyo&style=standard" class="package-link" id="pkg-link-tokyo">Estimate Cost <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials Section -->
+  <section class="testimonials" id="testimonials-sec">
+    <div class="container">
+      <h2 class="section-title reveal fade-up">What Our Clients Say</h2>
+      <p class="section-subtitle reveal fade-up">Hear from our travelers who experienced the luxury of hassle-free trip planning.</p>
+      
+      <div class="packages-grid">
+        <div class="info-card reveal scale-in" style="border-top-color: var(--accent-gold);">
+          <div style="color: var(--accent-gold); font-size: 1.25rem; margin-bottom: 12px;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-style: italic; color: var(--text-muted); margin-bottom: 20px;">"Our honeymoon in Bali was flawless. WanderLux took care of everything from private transfers to spa bookings. We felt like royalty!"</p>
+          <h4 style="font-size: 1.05rem; margin: 0;">Sarah & James K.</h4>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">Sydney, Australia</span>
+        </div>
+        
+        <div class="info-card reveal scale-in" style="border-top-color: var(--accent-gold); transition-delay: 0.1s;">
+          <div style="color: var(--accent-gold); font-size: 1.25rem; margin-bottom: 12px;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-style: italic; color: var(--text-muted); margin-bottom: 20px;">"The trip cost calculator on their website was remarkably accurate, and the appointment booking was swift. The Paris schedule was outstanding!"</p>
+          <h4 style="font-size: 1.05rem; margin: 0;">Arthur M.</h4>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">Melbourne, Australia</span>
+        </div>
+
+        <div class="info-card reveal scale-in" style="border-top-color: var(--accent-gold); transition-delay: 0.2s;">
+          <div style="color: var(--accent-gold); font-size: 1.25rem; margin-bottom: 12px;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-style: italic; color: var(--text-muted); margin-bottom: 20px;">"We traveled to Tokyo with the standard style multiplier. Amazing service quality. Our consultant was always helpful. Highly recommended!"</p>
+          <h4 style="font-size: 1.05rem; margin: 0;">Elena V.</h4>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">Auckland, NZ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="cta-banner-sec" style="background-color: var(--primary-deep); color: var(--bg-white); padding: 60px 0; text-align: center; position: relative; overflow: hidden;">
+    <div class="container reveal scale-in">
+      <h2 style="color: var(--bg-white); font-size: 2.2rem; margin-bottom: 12px;">Ready to Plan Your Next Adventure?</h2>
+      <p style="color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 30px auto;">Consult our holiday planner or calculate your dynamic vacation package rate using our interactive planner.</p>
+      <a href="appointment.html" class="btn btn-primary" id="cta-banner-book">Request Appointment Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <div class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">W</div>
+            <h1 style="color: var(--bg-white);">Wander<span>Lux</span></h1>
+          </div>
+          <p>Crafting bespoke luxury travel itineraries and guided vacations. Discover custom experiences around the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Cost Calculator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html?filter=packages">Holiday Packages</a></li>
+            <li><a href="destinations.html?filter=tours">Guided Tours</a></li>
+            <li><a href="destinations.html?filter=flights">Flights & Hotels</a></li>
+            <li><a href="destinations.html?filter=honeymoon">Honeymoon Specials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <span>123 Luxury Promenade, Level 4,<br>Melbourne VIC 3000, Australia</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <span>+61 (3) 9876 5432</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <span>bookings@wanderlux-travel.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WanderLux Travel Agency. All rights reserved. ICT502 Assessment 2.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

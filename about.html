@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the team at WanderLux Travel Agency. Learn about our mission, values, and our expert travel advisors who design custom luxury itineraries.">
+  <title>About Us | WanderLux Travel Agency</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">W</div>
+        <h1>Wander<span>Lux</span></h1>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" id="link-home">Home</a></li>
+          <li><a href="destinations.html" id="link-destinations">Destinations</a></li>
+          <li><a href="calculator.html" id="link-calculator">Cost Calculator</a></li>
+          <li><a href="about.html" class="active" id="link-about">About Us</a></li>
+          <li><a href="contact.html" id="link-contact">Contact</a></li>
+          <li><a href="appointment.html" class="mobile-cta-link" id="link-appt-mobile">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <a href="appointment.html" class="nav-cta" id="nav-btn-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- About Main Content Section -->
+  <section class="about-section" id="about-section-sec">
+    <div class="container">
+      
+      <!-- Company Story row -->
+      <div class="story-wrapper">
+        <div class="reveal slide-left">
+          <h2>Our Story & Passion</h2>
+          <p>Founded in Melbourne in 2014, WanderLux Travel Agency set out with a simple yet ambitious goal: to restore high-touch personalization and uncompromising luxury to the holiday planning industry.</p>
+          <p>We believe that travel is not merely about visiting a destination—it is about how that destination makes you feel. Our team works tirelessly to build direct relationships with the finest hotels, cruise operators, and local hosts, ensuring our clients receive VIP treatment, exclusive upgrades, and seamless coordination.</p>
+          <p>From the moment you consult our calculator to the day you return home, WanderLux manages every operational detail, allowing you to focus entirely on the joy of exploration.</p>
+        </div>
+        <div class="reveal slide-right">
+          <div style="position: relative; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 8px solid var(--bg-white);">
+            <img src="images/paris.png" alt="Travel consultant designing an itinerary" style="width: 100%; height: 380px; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Values -->
+      <h2 class="section-title reveal fade-up">Our Core Values</h2>
+      <p class="section-subtitle reveal fade-up">The foundational pillars that guide how we design itineraries, choose partners, and serve our travelers.</p>
+      
+      <div class="values-grid">
+        <!-- Value 1 -->
+        <div class="value-card reveal fade-up">
+          <div class="icon"><i class="fa-solid fa-gem"></i></div>
+          <h4>Excellence</h4>
+          <p>We accept nothing less than perfection, vetting every room, tour guide, and restaurant to maintain premium quality standards.</p>
+        </div>
+        <!-- Value 2 -->
+        <div class="value-card reveal fade-up" style="transition-delay: 0.15s;">
+          <div class="icon"><i class="fa-solid fa-signature"></i></div>
+          <h4>Personalization</h4>
+          <p>Every schedule is hand-drawn from scratch. We customize flight classes, hotel views, and transfers to suit your unique tastes.</p>
+        </div>
+        <!-- Value 3 -->
+        <div class="value-card reveal fade-up" style="transition-delay: 0.3s;">
+          <div class="icon"><i class="fa-solid fa-handshake"></i></div>
+          <h4>Integrity</h4>
+          <p>Honest pricing without hidden fees. We work transparently, providing accurate baseline estimates and booking receipts.</p>
+        </div>
+      </div>
+
+      <!-- Consultants/Team Profiles -->
+      <h2 class="section-title reveal fade-up" style="margin-top: 40px;">Our Consultants</h2>
+      <p class="section-subtitle reveal fade-up">Meet the dedicated travel designers who curate your dream vacations.</p>
+
+      <div class="team-grid">
+        <!-- Advisor 1 -->
+        <div class="team-card reveal fade-up">
+          <div class="team-img-container" style="background: linear-gradient(135deg, var(--primary-deep), var(--primary-teal)); display: flex; align-items: center; justify-content: center; color: var(--bg-white);">
+            <i class="fa-solid fa-user-tie" style="font-size: 5rem; color: var(--accent-gold);"></i>
+          </div>
+          <div class="team-info">
+            <h4>Marcus Vance</h4>
+            <span>Managing Director</span>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Marcus has 15+ years exploring remote retreats and oversees all corporate partner contracts.</p>
+          </div>
+        </div>
+
+        <!-- Advisor 2 -->
+        <div class="team-card reveal fade-up" style="transition-delay: 0.15s;">
+          <div class="team-img-container" style="background: linear-gradient(135deg, var(--primary-deep), var(--primary-teal)); display: flex; align-items: center; justify-content: center; color: var(--bg-white);">
+            <i class="fa-solid fa-user-astronaut" style="font-size: 5rem; color: var(--accent-gold);"></i>
+          </div>
+          <div class="team-info">
+            <h4>Sophia Lin</h4>
+            <span>Luxury Designer</span>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Specializing in private islands and honeymoon retreats across the Pacific and Indian oceans.</p>
+          </div>
+        </div>
+
+        <!-- Advisor 3 -->
+        <div class="team-card reveal fade-up" style="transition-delay: 0.3s;">
+          <div class="team-img-container" style="background: linear-gradient(135deg, var(--primary-deep), var(--primary-teal)); display: flex; align-items: center; justify-content: center; color: var(--bg-white);">
+            <i class="fa-solid fa-user-gear" style="font-size: 5rem; color: var(--accent-gold);"></i>
+          </div>
+          <div class="team-info">
+            <h4>Liam Sinclair</h4>
+            <span>Group Excursions Lead</span>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Liam coordinates private jets, complex train itineraries, and guided historic group tours.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Stats Counters Section (Scroll Activated) -->
+  <section class="stats-section" id="stats-section-sec">
+    <div class="container">
+      <div class="stats-grid">
+        <!-- Stat item 1 -->
+        <div class="stat-item">
+          <!-- The JavaScript will increment this from 0 to data-target -->
+          <h3 class="stat-number" data-target="12" data-suffix="+">0</h3>
+          <p>Years Experience</p>
+        </div>
+        <!-- Stat item 2 -->
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="15000" data-suffix="+">0</h3>
+          <p>Happy Clients</p>
+        </div>
+        <!-- Stat item 3 -->
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="45" data-suffix="+">0</h3>
+          <p>Exotic Locations</p>
+        </div>
+        <!-- Stat item 4 -->
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="99" data-suffix="%">0</h3>
+          <p>Satisfaction Rate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <div class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">W</div>
+            <h1 style="color: var(--bg-white);">Wander<span>Lux</span></h1>
+          </div>
+          <p>Crafting bespoke luxury travel itineraries and guided vacations. Discover custom experiences around the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Cost Calculator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html?filter=packages">Holiday Packages</a></li>
+            <li><a href="destinations.html?filter=tours">Guided Tours</a></li>
+            <li><a href="destinations.html?filter=flights">Flights & Hotels</a></li>
+            <li><a href="destinations.html?filter=honeymoon">Honeymoon Specials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <span>123 Luxury Promenade, Level 4,<br>Melbourne VIC 3000, Australia</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <span>+61 (3) 9876 5432</span>
+            </li>
+            <li>
+              <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <span>bookings@wanderlux-travel.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WanderLux Travel Agency. All rights reserved. ICT502 Assessment 2.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
